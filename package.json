@@ -1,0 +1,16 @@
+{
+  "name": "confidential-token-wallet-backend",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:indexer": "npm -w packages/indexer run dev",
+    "dev:api": "npm -w packages/api run dev",
+    "build": "npm -w packages/shared run build && npm -w packages/indexer run build && npm -w packages/api run build",
+    "test": "npm -w packages/indexer run test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
