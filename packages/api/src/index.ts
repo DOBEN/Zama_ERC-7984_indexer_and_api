@@ -1,6 +1,6 @@
 import Fastify from "fastify";
 import cors from "@fastify/cors";
-import { migrate, config } from "@confidential-indexer/shared";
+import { migrate, config } from "@confidential-token-wallet-backend/shared";
 import { healthRoutes } from "./routes/health.js";
 import { balanceRoutes } from "./routes/balance.js";
 import { transferRoutes } from "./routes/transfers.js";

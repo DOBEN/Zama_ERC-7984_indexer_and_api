@@ -1,6 +1,6 @@
 import type { Log } from "viem";
 import { decodeEventLog } from "viem";
-import { getDb } from "@confidential-indexer/shared";
+import { getDb } from "@confidential-token-wallet-backend/shared";
 import { ENCRYPTED_TOKEN_ABI } from "./abi.js";
 import type { DecryptionService } from "./decrypt.js";
 

@@ -1,6 +1,6 @@
 import { createPublicClient, http, type PublicClient } from "viem";
 import { sepolia, hardhat } from "viem/chains";
-import { getDb, config } from "@confidential-indexer/shared";
+import { getDb, config } from "@confidential-token-wallet-backend/shared";
 import { ENCRYPTED_TOKEN_ABI } from "./abi.js";
 import { EventProcessor } from "./processor.js";
 

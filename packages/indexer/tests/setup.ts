@@ -1,4 +1,4 @@
-import { migrate, closeDb } from "@confidential-indexer/shared";
+import { migrate, closeDb } from "@confidential-token-wallet-backend/shared";
 
 beforeAll(async () => {
   await migrate();

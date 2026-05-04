@@ -1,4 +1,4 @@
-import { migrate, config } from "@confidential-indexer/shared";
+import { migrate, config } from "@confidential-token-wallet-backend/shared";
 import { createDecryptionService } from "./decrypt.js";
 import { EventProcessor } from "./processor.js";
 import { startWatcher } from "./watcher.js";

@@ -1,5 +1,5 @@
 import type { FastifyInstance } from "fastify";
-import { getDb } from "@confidential-indexer/shared";
+import { getDb } from "@confidential-token-wallet-backend/shared";
 
 export async function healthRoutes(app: FastifyInstance): Promise<void> {
   app.get("/v0/health", async (_req, reply) => {

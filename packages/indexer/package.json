@@ -1,5 +1,5 @@
 {
-  "name": "@confidential-indexer/indexer",
+  "name": "@confidential-token-wallet-backend/indexer",
   "version": "0.1.0",
   "type": "module",
   "main": "./dist/index.js",
@@ -11,7 +11,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@confidential-indexer/shared": "*",
+    "@confidential-token-wallet-backend/shared": "*",
     "@zama-fhe/sdk": "alpha",
     "ethers": "^6.13.0",
     "viem": "^2.21.0"

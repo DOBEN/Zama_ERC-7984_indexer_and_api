@@ -1,5 +1,5 @@
 {
-  "name": "@confidential-indexer/api",
+  "name": "@confidential-token-wallet-backend/api",
   "version": "0.1.0",
   "type": "module",
   "main": "./dist/index.js",
@@ -9,7 +9,7 @@
     "start": "node dist/index.js"
   },
   "dependencies": {
-    "@confidential-indexer/shared": "*",
+    "@confidential-token-wallet-backend/shared": "*",
     "@fastify/cors": "^10.0.0",
     "fastify": "^5.1.0"
   },

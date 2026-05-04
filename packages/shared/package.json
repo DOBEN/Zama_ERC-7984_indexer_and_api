@@ -1,5 +1,5 @@
 {
-  "name": "@confidential-indexer/shared",
+  "name": "@confidential-token-wallet-backend/shared",
   "version": "0.1.0",
   "type": "module",
   "exports": {

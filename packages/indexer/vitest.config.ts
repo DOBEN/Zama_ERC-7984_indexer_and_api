@@ -20,7 +20,7 @@ export default defineConfig({
   },
   resolve: {
     alias: {
-      "@confidential-indexer/shared": resolve(__dirname, "../shared/src/index.ts"),
+      "@confidential-token-wallet-backend/shared": resolve(__dirname, "../shared/src/index.ts"),
     },
   },
 });

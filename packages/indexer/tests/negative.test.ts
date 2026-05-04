@@ -10,7 +10,7 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import Fastify from "fastify";
 import { encodeEventTopics, padHex } from "viem";
-import { getDb } from "@confidential-indexer/shared";
+import { getDb } from "@confidential-token-wallet-backend/shared";
 import { ENCRYPTED_TOKEN_ABI } from "../src/abi.js";
 import { EventProcessor } from "../src/processor.js";
 import type { DecryptionService } from "../src/decrypt.js";

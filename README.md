@@ -1,6 +1,6 @@
 # Confidential Token Indexer and API for a Backend Wallet Service
 
-Two-service system that watche an ERC-7984 confidential token contract, decrypts transfer amounts via the Zama SDK (if on the ACL list), and exposes an read API.
+Two-service system that watch an ERC-7984 confidential token contract, decrypts transfer amounts via the Zama SDK (if on the ACL list), and exposes an API.
 
 - [indexer service](./packages/indexer): Traversing the chain, inserting data into the database as it is generated on the blockchain.
 - [api service](./packages/api): Providing an API for querying the database for wallets to consume.

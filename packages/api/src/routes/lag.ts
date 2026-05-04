@@ -1,5 +1,5 @@
 import type { FastifyInstance } from "fastify";
-import { getDb, config } from "@confidential-indexer/shared";
+import { getDb, config } from "@confidential-token-wallet-backend/shared";
 
 const BLOCK_TIME_MS = 12_000; // ~12 s per block on Sepolia / mainnet
 

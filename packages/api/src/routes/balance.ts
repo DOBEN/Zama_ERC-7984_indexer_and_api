@@ -1,5 +1,5 @@
 import type { FastifyInstance } from "fastify";
-import { getDb } from "@confidential-indexer/shared";
+import { getDb } from "@confidential-token-wallet-backend/shared";
 
 interface BalanceParams {
   address: string;

@@ -11,7 +11,7 @@ import { cleartext } from "@zama-fhe/sdk";
 import { createConfig } from "@zama-fhe/sdk/ethers";
 import { sepolia as zamaSepolia, hardhat as zamaHardhat } from "@zama-fhe/sdk/chains";
 import { ethers } from "ethers";
-import { config } from "@confidential-indexer/shared";
+import { config } from "@confidential-token-wallet-backend/shared";
 
 export type DecryptResult =
   | { status: "decrypted"; value: bigint }

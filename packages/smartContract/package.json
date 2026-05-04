@@ -1,5 +1,5 @@
 {
-  "name": "@confidential-indexer/smart-contract",
+  "name": "@confidential-token-wallet-backend/smart-contract",
   "version": "0.1.0",
   "private": true,
   "scripts": {
