@@ -26,6 +26,7 @@ docker run -p 5432:5432 -e POSTGRES_PASSWORD=password -e POSTGRES_DB="indexer" -
 
 # 3. Start indexer + API (separate terminals, from repo root)
 cp .env.example .env # Fill in the environmental variables
+npm run build
 npm run dev:indexer
 npm run dev:api
 ```
@@ -63,7 +64,7 @@ How far behind the indexer is relative to the chain head.
 ```
 
 ```
-curl http://localhost:3001/v0/lag
+curl http://localhost:3000/v0/lag
 ```
 
 `status` values:
@@ -86,7 +87,7 @@ curl http://localhost:3001/v0/lag
 ```
 
 ```
-curl -X GET "http://localhost:3001/v0/balance/0x2E801888545b65379e7E75909813D9dB348f5D50" | jq
+curl -X GET "http://localhost:3000/v0/balance/0x2E801888545b65379e7E75909813D9dB348f5D50" | jq
 ```
 
 The balance figure represents only the cleartext portion.
@@ -113,7 +114,7 @@ The balance figure represents only the cleartext portion.
 ```
 
 ```
-curl -s "http://localhost:3001/v0/transfers/0x2E801888545b65379e7E75909813D9dB348f5D50?page=1&limit=20" | jq
+curl -s "http://localhost:3000/v0/transfers/0x2E801888545b65379e7E75909813D9dB348f5D50?page=1&limit=20" | jq
 ```
 
 ## Smart contracts with Hardhat (`packages/smartContract`)
